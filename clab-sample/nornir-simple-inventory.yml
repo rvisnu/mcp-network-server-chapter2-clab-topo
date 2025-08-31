@@ -1,0 +1,26 @@
+---
+ceos1:
+    username: admin
+    password: admin
+    platform: arista_ceos
+    hostname: 172.20.20.5
+ceos2:
+    username: admin
+    password: admin
+    platform: arista_ceos
+    hostname: 172.20.20.6
+ceos3:
+    username: admin
+    password: admin
+    platform: arista_ceos
+    hostname: 172.20.20.4
+ceos4:
+    username: admin
+    password: admin
+    platform: arista_ceos
+    hostname: 172.20.20.2
+ixp_switch:
+    username: admin
+    password: admin
+    platform: arista_ceos
+    hostname: 172.20.20.3

@@ -1,0 +1,258 @@
+{
+  "name": "sample",
+  "type": "clab",
+  "clab": {
+    "config": {
+      "prefix": "clab",
+      "mgmt": {
+        "network": "mgmt",
+        "bridge": "br-7b1522313a3e",
+        "ipv4-subnet": "172.20.20.0/24",
+        "ipv4-gw": "172.20.20.1",
+        "external-access": true
+      }
+    }
+  },
+  "ssh-pub-keys": ["ecdsa-sha2-nistp256 AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBLRpKTPmjJWZpR0YUY6M9ynyi5WErLd3TFUCmWiKM57aEFQ4NaQlfOY6p/cluJ2yBcZbDDfd1hUNbe+oV4Guuq0=","ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIFLks/1KyMKVOljBS7m0nwTMoFXz+59kQyalE9pdMa5r"],
+  "nodes": {
+    "ceos1": {
+      "index": "0",
+      "shortname": "ceos1",
+      "longname": "clab-sample-ceos1",
+      "fqdn": "ceos1.sample.io",
+      "group": "",
+      "labdir": "/home/clab/ceos-101/clab-sample/ceos1",
+      "kind": "arista_ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.5",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "00:1c:73:17:b1:4d",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-7b1522313a3e",
+        "clab-node-group": "",
+        "clab-node-kind": "arista_ceos",
+        "clab-node-lab-dir": "/home/clab/ceos-101/clab-sample/ceos1",
+        "clab-node-longname": "clab-sample-ceos1",
+        "clab-node-name": "ceos1",
+        "clab-node-type": "",
+        "clab-owner": "clab",
+        "clab-topo-file": "/home/clab/ceos-101/topology.clab.yaml",
+        "containerlab": "sample"
+      },
+      "port-bindings": [
+        {
+          "host-ip": "0.0.0.0",
+          "host-port": 2291,
+          "port": 22,
+          "protocol": "tcp"
+        },
+        {
+          "host-ip": "::",
+          "host-port": 2291,
+          "port": 22,
+          "protocol": "tcp"
+        }
+      ]
+    },
+    "ceos2": {
+      "index": "1",
+      "shortname": "ceos2",
+      "longname": "clab-sample-ceos2",
+      "fqdn": "ceos2.sample.io",
+      "group": "",
+      "labdir": "/home/clab/ceos-101/clab-sample/ceos2",
+      "kind": "arista_ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.6",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "00:1c:73:85:bb:ff",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-7b1522313a3e",
+        "clab-node-group": "",
+        "clab-node-kind": "arista_ceos",
+        "clab-node-lab-dir": "/home/clab/ceos-101/clab-sample/ceos2",
+        "clab-node-longname": "clab-sample-ceos2",
+        "clab-node-name": "ceos2",
+        "clab-node-type": "",
+        "clab-owner": "clab",
+        "clab-topo-file": "/home/clab/ceos-101/topology.clab.yaml",
+        "containerlab": "sample"
+      },
+      "port-bindings": [
+      ]
+    },
+    "ceos3": {
+      "index": "2",
+      "shortname": "ceos3",
+      "longname": "clab-sample-ceos3",
+      "fqdn": "ceos3.sample.io",
+      "group": "",
+      "labdir": "/home/clab/ceos-101/clab-sample/ceos3",
+      "kind": "arista_ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.4",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "00:1c:73:31:d9:a8",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-7b1522313a3e",
+        "clab-node-group": "",
+        "clab-node-kind": "arista_ceos",
+        "clab-node-lab-dir": "/home/clab/ceos-101/clab-sample/ceos3",
+        "clab-node-longname": "clab-sample-ceos3",
+        "clab-node-name": "ceos3",
+        "clab-node-type": "",
+        "clab-owner": "clab",
+        "clab-topo-file": "/home/clab/ceos-101/topology.clab.yaml",
+        "containerlab": "sample"
+      },
+      "port-bindings": [
+      ]
+    },
+    "ceos4": {
+      "index": "3",
+      "shortname": "ceos4",
+      "longname": "clab-sample-ceos4",
+      "fqdn": "ceos4.sample.io",
+      "group": "",
+      "labdir": "/home/clab/ceos-101/clab-sample/ceos4",
+      "kind": "arista_ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.2",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "00:1c:73:8c:08:ac",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-7b1522313a3e",
+        "clab-node-group": "",
+        "clab-node-kind": "arista_ceos",
+        "clab-node-lab-dir": "/home/clab/ceos-101/clab-sample/ceos4",
+        "clab-node-longname": "clab-sample-ceos4",
+        "clab-node-name": "ceos4",
+        "clab-node-type": "",
+        "clab-owner": "clab",
+        "clab-topo-file": "/home/clab/ceos-101/topology.clab.yaml",
+        "containerlab": "sample"
+      },
+      "port-bindings": [
+      ]
+    },
+    "ixp_switch": {
+      "index": "4",
+      "shortname": "ixp_switch",
+      "longname": "clab-sample-ixp_switch",
+      "fqdn": "ixp_switch.sample.io",
+      "group": "",
+      "labdir": "/home/clab/ceos-101/clab-sample/ixp_switch",
+      "kind": "arista_ceos",
+      "image": "ceos:4.34.1F",
+      "mgmt-net": "",
+      "mgmt-intf": "Management0",
+      "mgmt-ipv4-address": "172.20.20.3",
+      "mgmt-ipv4-prefix-length": 24,
+      "mgmt-ipv6-address": "",
+      "mgmt-ipv6-prefix-length": 0,
+      "mac-address": "00:1c:73:9a:7f:d0",
+      "labels": {
+        "clab-mgmt-net-bridge": "br-7b1522313a3e",
+        "clab-node-group": "",
+        "clab-node-kind": "arista_ceos",
+        "clab-node-lab-dir": "/home/clab/ceos-101/clab-sample/ixp_switch",
+        "clab-node-longname": "clab-sample-ixp_switch",
+        "clab-node-name": "ixp_switch",
+        "clab-node-type": "",
+        "clab-owner": "clab",
+        "clab-topo-file": "/home/clab/ceos-101/topology.clab.yaml",
+        "containerlab": "sample"
+      },
+      "port-bindings": [
+      ]
+    }
+  },
+  "links": [
+    {
+      "a": {
+        "node": "ceos1",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:52:70:07",
+        "peer": "z"
+      },
+      "z": {
+        "node": "ceos2",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:56:40:06",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "ceos2",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:55:b4:9d",
+        "peer": "z"
+      },
+      "z": {
+        "node": "ceos3",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:3a:ce:ac",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "ceos3",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:dc:21:d4",
+        "peer": "z"
+      },
+      "z": {
+        "node": "ceos4",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:a6:26:28",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "ceos1",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:cb:b7:10",
+        "peer": "z"
+      },
+      "z": {
+        "node": "ixp_switch",
+        "interface": "eth1",
+        "mac": "aa:c1:ab:ac:0f:96",
+        "peer": "a"
+      }
+    },
+    {
+      "a": {
+        "node": "ixp_switch",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:b4:a7:01",
+        "peer": "z"
+      },
+      "z": {
+        "node": "ceos4",
+        "interface": "eth2",
+        "mac": "aa:c1:ab:5e:e4:49",
+        "peer": "a"
+      }
+    }
+  ]
+}

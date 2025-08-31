@@ -1,13 +1,38 @@
 name: sample
-prefix: "" 
+mgmt:
+  network: mgmt
+  ipv4-subnet: 172.20.20.0/24
 topology:
   kinds:
-    ceos:
+    arista_ceos:
       image: ceos:4.34.1F
   nodes:
     ceos1:
-      kind: ceos 
+      kind: arista_ceos
+      ports:
+        - 2291:22
+      startup-config: configs/ceos1.conf
+      mgmt-ipv4: 172.20.20.5
+      image: ceos:4.34.1F
     ceos2:
-      kind: ceos
+      kind: arista_ceos
+      startup-config: configs/ceos2.conf
+      image: ceos:4.34.1F
+    ceos3:
+      kind: arista_ceos
+      startup-config: configs/ceos3.conf
+      image: ceos:4.34.1F
+    ceos4:
+      kind: arista_ceos
+      startup-config: configs/ceos4.conf
+      image: ceos:4.34.1F
+    ixp_switch:
+      kind: arista_ceos
+      startup-config: configs/ixp_switch.conf
+      image: ceos:4.34.1F
   links:
-    - endpoints: ["ceos1:eth1", "ceos2:eth1"]
+    - endpoints: [ ceos1:eth1, ceos2:eth1 ]
+    - endpoints: [ ceos2:eth2, ceos3:eth1 ]
+    - endpoints: [ ceos3:eth2, ceos4:eth1 ]
+    - endpoints: [ ceos1:eth2, ixp_switch:eth1 ]
+    - endpoints: [ ixp_switch:eth2, ceos4:eth2 ]
